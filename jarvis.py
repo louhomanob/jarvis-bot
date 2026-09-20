@@ -1,6 +1,7 @@
 REPLIES = {
     "hello": "Good evening, sir.",
     "status": "All systems operational.",
+    "tea": "The stall closes at eleven, sir.",
 }
 
 if __name__ == "__main__":
